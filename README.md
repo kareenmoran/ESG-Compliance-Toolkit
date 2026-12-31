@@ -17,3 +17,16 @@ python src/carbon_footprint.py
 python src/dma_esrs.py
 python src/taxonomy_ecovadis.py
 streamlit run app/streamlit_app.py
+
+
+## Executive Deliverables & Audit Trail
+- **[Executive Sustainability Summary (PDF)](outputs/LeineTech_Executive_Sustainability_Summary.pdf):** 2-page board briefing summarizing FY 2025 baseline KPIs, visual findings, and a prioritized 12-month action plan.
+- **[ESRS Data Collection Template (Excel)](outputs/LeineTech_ESRS_Data_Collection_Template.xlsx):** Audit-ready register linking ESRS disclosure points to department owners, source evidence requirements, and data-quality ratings (1–5).
+
+## Methodological Assumptions & Lessons Learned
+- **Scope 2 Dual Reporting:** Location-based and market-based electricity emissions are tracked separately in line with the GHG Protocol Scope 2 Guidance to reflect both grid reality and contractual renewable tariffs (GoOs).
+- **Scope 3 Data Maturity:** Purchased goods and services (Cat. 1 — steel & aluminum) currently rely on industry-average emission factors (`Data Quality: 2/5`). Replacing these with primary supplier EPDs/PCRs is the highest-impact data-quality upgrade.
+- **EU Taxonomy Bottleneck:** While *Industrial Recycling & Scrap Recovery* (`NACE E38.3`) is Taxonomy-eligible, alignment is currently gated by missing **Do No Significant Harm (DNSH)** documentation rather than core activity eligibility.
+- **Physical Climate Risk Bridge:** Site-level climate risk screening (ESRS E1 Adaptation / EU Taxonomy Appendix A) directly connects to the companion geospatial projects for Region Hannover (`Hannover-Flood-Risk` and `Hannover-Urban-Heat-Risk`).
+
+
