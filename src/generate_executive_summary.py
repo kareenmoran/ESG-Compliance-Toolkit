@@ -190,16 +190,16 @@ elements.append(Spacer(1, 10))
 elements.append(Paragraph("3. EU Taxonomy &amp; EcoVadis Visual Summary", h2_style))
 if os.path.exists("outputs/charts/taxonomy_ecovadis_summary.png"):
     elements.append(Image("outputs/charts/taxonomy_ecovadis_summary.png", width=178 * mm, height=76 * mm))
+    elements.append(Spacer(1, 5))
 
-elements.append(Spacer(1, 10))
-elements.append(Paragraph("4. Data Quality &amp; Next Governance Steps", h2_style))
 elements.append(Paragraph(
-    "&bull; Maintain dual Scope 2 reporting (location-based and market-based) in accordance with the GHG Protocol Scope 2 Guidance.<br/>"
-    "&bull; Replace industry-average emission factors in Scope 3 Cat. 1 with primary supplier-specific data (PCR / EPD) on an annual cycle.<br/>"
-    "&bull; Pair quantitative disclosures with auditable source documentation (utility bills, ERP spend exports, EHS incident logs) "
-    "using the accompanying <i>ESRS Data Collection Template</i>.",
+    "<b>EU Taxonomy KPIs (left):</b> Decarbonization investments drive the strongest alignment in <b>CapEx</b> "
+    "(73.8% eligible; 59.5% aligned), followed by <b>OpEx</b> (50.0% eligible; 38.9% aligned) and <b>Turnover</b> "
+    "(35.0% eligible; 24.0% aligned). Closing the gap between eligible and aligned shares depends primarily on "
+    "completing <i>Do No Significant Harm (DNSH)</i> evidence for recycling and retrofit activities.<br/>"
+    "<b>EcoVadis Readiness (right):</b> The weighted score rises from <b>61.2 to 73.0 / 100</b> (+11.8 points) "
+    "across all four pillars&mdash;Environment (68 &rarr; 78), Labor &amp; Human Rights (62 &rarr; 72), "
+    "Ethics (58 &rarr; 70), and Sustainable Procurement (45 &rarr; 65). Addressing the +20-point jump in "
+    "Sustainable Procurement is the single largest lever for overall rating improvement.",
     body_style
 ))
-
-doc.build(elements)
-print(f"Generated {out_path}")
