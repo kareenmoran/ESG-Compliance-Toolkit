@@ -35,4 +35,13 @@ streamlit run app/streamlit_app.py
 - **EU Taxonomy Bottleneck:** While *Industrial Recycling & Scrap Recovery* (`NACE E38.3`) is Taxonomy-eligible, alignment is currently gated by missing **Do No Significant Harm (DNSH)** documentation rather than core activity eligibility.
 - **Physical Climate Risk Bridge:** Site-level climate risk screening (ESRS E1 Adaptation / EU Taxonomy Appendix A) directly connects to the companion geospatial projects for Region Hannover (`Hannover-Flood-Risk` and `Hannover-Urban-Heat-Risk`).
 
+## Additional Compliance & Geospatial Modules
+- **Physical Climate Risk Screening (EU Taxonomy Appendix A / ESRS E1-9):** Site-level hazard matrix for two LeineTech GmbH facilities in Region Hannover (`outputs/LeineTech_EU_Taxonomy_AppendixA_Climate_Risk.csv`), bridging corporate sustainability disclosures with companion geospatial repositories (`Hannover-Flood-Risk` and `Hannover-Urban-Heat-Risk`).
+- **LkSG / CSDDD Supply Chain Risk Screening:** Weighted supplier risk scoring across country risk (40%), sector risk (40%), and governance gaps (20%) with recommended Corrective Action Plans (`outputs/LeineTech_LkSG_Supplier_Risk_Screening.csv`).
+
+## Audit Readiness & Data Quality Roadmap
+- **Data Quality Ratings (DQR 1–5):** Scope 3 Cat. 1 (*steel & aluminum*) currently uses spend-based / industry-average factors (`DQR 2/5`). The next maturity step is replacing these with supplier-specific EPDs/PCRs and metered primary data (`DQR 4–5/5`).
+- **EU Taxonomy DNSH Bottleneck:** Eligibility (`73.8%` CapEx / `35.0%` Turnover) currently exceeds alignment (`59.5%` / `24.0%`) due to missing *Do No Significant Harm (DNSH)* evidence—not core activity eligibility.
+- **Dual Scope 2 Reporting:** Location-based and market-based electricity emissions are tracked separately per GHG Protocol Scope 2 Guidance to reflect both grid reality and contractual renewable tariffs (GoOs).
+
 
