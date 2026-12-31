@@ -112,6 +112,18 @@ if os.path.exists("outputs/charts/ccf_decarbonization_scenario.png") and os.path
         ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
     ]))
     elements.append(chart_tbl)
+    elements.append(Spacer(1, 6))
+elements.append(Paragraph(
+    "<b>Corporate Carbon Footprint (left):</b> Total market-based emissions drop by <b>34.2%</b> from "
+    "<b>4,732.5 tCO<sub>2</sub>e</b> (FY 2025 baseline) to <b>3,113.5 tCO<sub>2</sub>e</b> by 2030. "
+    "Scope 3 purchased goods and services dominate both scenarios, underscoring that supplier engagement and "
+    "recycled-metal sourcing are essential alongside 100% renewable power and fleet electrification.<br/>"
+    "<b>Double Materiality Matrix (right):</b> Seven of nine evaluated ESRS topics exceed the &ge; 3.0 materiality "
+    "threshold (shaded blue quadrant). <i>E1 Climate Change Mitigation</i>, <i>S1 Own Workforce</i>, and "
+    "<i>E5 Circular Economy</i> score highest on both impact and financial materiality, while "
+    "<i>E3 Water &amp; Marine Resources</i> and <i>E4 Biodiversity</i> currently fall below the reporting threshold.",
+    body_style
+))
 
 elements.append(Spacer(1, 8))
 elements.append(Paragraph(
@@ -194,6 +206,15 @@ action_tbl.setStyle(TableStyle([
 ]))
 elements.append(action_tbl)
 elements.append(Spacer(1, 10))
+elements.append(Spacer(1, 6))
+elements.append(Paragraph(
+    "<b>Execution Focus:</b> Workstreams 1&ndash;3 carry <b>High</b> impact ratings and directly target the largest "
+    "score and emissions levers&mdash;closing the Sustainable Procurement gap (EcoVadis), eliminating Scope 2 "
+    "market-based electricity emissions via GoOs, and replacing industry-average Scope 3 Cat. 1 factors with primary "
+    "supplier EPDs. Workstreams 4&ndash;5 strengthen audit readiness by compiling DNSH evidence and standardizing "
+    "HR, safety, and ethics KPIs across departments.",
+    body_style
+))
 
 elements.append(Paragraph("3. EU Taxonomy &amp; EcoVadis Visual Summary", h2_style))
 if os.path.exists("outputs/charts/taxonomy_ecovadis_summary.png"):
