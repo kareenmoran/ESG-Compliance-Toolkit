@@ -1,5 +1,6 @@
 import os
 from reportlab.lib.pagesizes import A4
+from reportlab.lib.enums import TA_JUSTIFY
 from reportlab.lib import colors
 from reportlab.lib.units import mm
 from reportlab.platypus import (
@@ -29,7 +30,14 @@ border = colors.HexColor("#cbd5e1")
 title_style = ParagraphStyle("TitleCustom", parent=styles["Title"], fontSize=18, leading=22, textColor=dark, spaceAfter=4, alignment=0)
 subtitle_style = ParagraphStyle("SubCustom", parent=styles["Normal"], fontSize=9, leading=12, textColor=slate, spaceAfter=10)
 h2_style = ParagraphStyle("H2Custom", parent=styles["Heading2"], fontSize=12, leading=15, textColor=primary, spaceBefore=10, spaceAfter=5)
-body_style = ParagraphStyle("BodyCustom", parent=styles["Normal"], fontSize=9, leading=13, textColor=dark)
+body_style = ParagraphStyle(
+    "BodyCustom",
+    parent=styles["Normal"],
+    fontSize=9,
+    leading=13,
+    textColor=dark,
+    alignment=TA_JUSTIFY,
+)
 small_style = ParagraphStyle("SmallCustom", parent=styles["Normal"], fontSize=7.5, leading=10, textColor=slate)
 
 kpi_val_style = ParagraphStyle("KpiVal", parent=styles["Normal"], fontSize=11, leading=13, fontName="Helvetica-Bold", textColor=primary, alignment=1)
