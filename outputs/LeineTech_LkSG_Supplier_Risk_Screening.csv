@@ -1,0 +1,9 @@
+Supplier,Category,Country,Spend_EUR,Country_Risk,Sector_Risk,Code_of_Conduct_Signed,Audit_Status,Governance_Gap_Score,Weighted_LkSG_Risk,Risk_Tier,Recommended_CAP
+Gujarat Surface Coatings,Electroplating / Chemicals,India,980000,3.9,4.6,False,Not Started,5.0,4.4,High (Priority Action),"Require Supplier CoC, request SAQ/EPD, schedule third-party audit"
+Jiangsu Precision Parts Co.,CNC Components,China,2400000,4.1,3.9,False,Not Started,5.0,4.2,High (Priority Action),"Require Supplier CoC, request SAQ/EPD, schedule third-party audit"
+Anadolu Metal Sanayi A.Ş.,Castings & Forgings,Turkey,1900000,3.6,4.2,True,Pending,2.0,3.52,High (Priority Action),"Require Supplier CoC, request SAQ/EPD, schedule third-party audit"
+AluTech Silesia Sp. z o.o.,Aluminum Extrusions,Poland,2850000,1.8,3.4,True,Desktop Review,1.5,2.38,Medium (Monitor),Annual self-assessment questionnaire & Scope 3 primary data request
+Bohemia Tooling s.r.o.,Carbide Cutting Tools,Czechia,640000,1.6,2.5,True,Desktop Review,1.5,1.94,Low,Maintain annual compliance monitoring
+StahlWerk Nord GmbH,Specialty Steel,Germany,4200000,1.2,2.8,True,Verified,1.0,1.8,Low,Maintain annual compliance monitoring
+Sachsen Logistik AG,Road Freight & Warehousing,Germany,1350000,1.2,2.2,True,Verified,1.0,1.56,Low,Maintain annual compliance monitoring
+NordicGreen Power GmbH,Industrial Electricity (GoO),Germany,760000,1.0,1.2,True,Verified,1.0,1.08,Low,Maintain annual compliance monitoring
