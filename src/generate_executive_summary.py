@@ -203,3 +203,4 @@ elements.append(Paragraph(
     "Sustainable Procurement is the single largest lever for overall rating improvement.",
     body_style
 ))
+doc.build(elements)
