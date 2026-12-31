@@ -1,0 +1,10 @@
+ESRS,Topic,Impact_Score,Financial_Score,Data_Status,Key_Gap,Material_Impact,Material_Financial,Double_Materiality
+E1,Climate Change Mitigation (Scope 1-3),4.6,4.3,Ready (CCF complete),Collect primary supplier EF for Cat. 1,True,True,True
+E1,Climate Change Adaptation (Flood/Heat),3.4,3.8,Partial,Site-level climate risk assessment needed,True,True,True
+E2,"Pollution (Air, Water, Substances)",3.5,2.8,Partial,Consolidate VOC/wastewater monitoring logs,True,False,True
+E3,Water & Marine Resources,2.6,2.2,Low priority,Verify municipal water withdrawal data,False,False,False
+E4,Biodiversity & Ecosystems,2.1,1.8,Low priority,Document site proximity to protected areas,False,False,False
+E5,Circular Economy (Metal Scrap & Waste),4.1,3.7,Partial,Quantify % recycled input steel/aluminum,True,True,True
+S1,Own Workforce (Health & Safety),4.2,3.5,Partial,Standardize TRIR & training hours reporting,True,True,True
+S2,Workers in the Value Chain,3.2,3.1,Gap,Implement supplier Code of Conduct audits,True,True,True
+G1,Business Conduct (Ethics & Anti-Bribery),3.1,3.4,Partial,Formalize whistleblowing & ethics training KPIs,True,True,True

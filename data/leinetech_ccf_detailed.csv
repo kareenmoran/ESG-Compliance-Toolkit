@@ -1,0 +1,10 @@
+Scope,Category,Unit,Activity,EF_kgCO2e,Source,tCO2e
+Scope 1,Stationary Combustion (Natural Gas),kWh,1850000,0.201,UBA benchmark,371.85
+Scope 1,Mobile Combustion (Diesel Fleet),L,95000,2.65,UBA/DEFRA benchmark,251.75
+Scope 1,Mobile Combustion (Petrol Fleet),L,28000,2.32,UBA/DEFRA benchmark,64.96
+Scope 2 (Location-Based),Purchased Electricity (DE Grid Mix),kWh,2400000,0.38,UBA DE Grid Mix,912.0
+Scope 2 (Market-Based),Purchased Electricity (40% Green Tariff),kWh,2400000,0.228,Supplier Mix,547.2
+Scope 3,Cat. 1 - Purchased Goods (Steel/Aluminum),t,1450,2100.0,Industry Avg,3045.0
+Scope 3,Cat. 4 - Upstream Transport (Road Freight),tkm,850000,0.115,UBA Freight,97.75
+Scope 3,Cat. 5 - Waste Generated in Operations,t,180,420.0,DEFRA Waste,75.6
+Scope 3,Cat. 7 - Employee Commuting,pkm,1920000,0.145,UBA Commuting,278.4

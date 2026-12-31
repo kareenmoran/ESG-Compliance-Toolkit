@@ -1,0 +1,5 @@
+Activity,NACE,Eligible,Aligned,Turnover_EUR_M,CapEx_EUR_M,OpEx_EUR_M,Notes
+Precision Metal Components (Conventional),C25.6,False,False,44.2,1.1,0.9,Non-eligible core manufacturing
+Low-Carbon Machinery Retrofit Kits,C28.9,True,True,16.3,1.4,0.4,Substantial contribution to CCM + DNSH met
+Industrial Recycling & Scrap Recovery,E38.3,True,False,7.5,0.6,0.2,Eligible; DNSH documentation pending
+Rooftop Solar PV & Heat Pump Installation,D35.1,True,True,0.0,1.1,0.3,Aligned CapEx/OpEx enabling decarbonization
