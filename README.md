@@ -1,4 +1,10 @@
 # ESG & Sustainability Compliance Toolkit — LeineTech GmbH
+[![Live App](https://img.shields.io/badge/Streamlit-Live_Dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://leinetech-esg-toolkit.streamlit.app/)
+[![PDF Report](https://img.shields.io/badge/Executive_Summary-PDF-blue)](outputs/LeineTech_Executive_Sustainability_Summary.pdf)
+[![Excel Template](https://img.shields.io/badge/ESRS_Audit_Register-Excel-217346?logo=microsoftexcel&logoColor=white)](outputs/LeineTech_ESRS_Data_Collection_Template.xlsx)
+
+![Executive Summary Preview](docs/assets/executive_summary_preview.png)
+![Streamlit Dashboard Preview](docs/assets/streamlit_dashboard.png)
 
 End-to-end Python workflow and interactive **Streamlit** dashboard modeling corporate sustainability compliance for a fictional German *Mittelstand* precision machinery manufacturer (**LeineTech GmbH**, Hannover region | ~320 employees | €68M annual turnover).
 
