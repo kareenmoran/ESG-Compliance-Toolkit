@@ -94,44 +94,79 @@ elements.append(Paragraph(
 ))
 elements.append(Spacer(1, 6))
 
+cell_style = ParagraphStyle(
+    "CellCustom", parent=styles["Normal"], fontSize=8, leading=10.5, textColor=dark
+)
+cell_center = ParagraphStyle(
+    "CellCenter", parent=cell_style, alignment=1
+)
+header_style = ParagraphStyle(
+    "HeaderCustom", parent=styles["Normal"], fontSize=8.2, leading=10, textColor=colors.white, fontName="Helvetica-Bold"
+)
+header_center = ParagraphStyle(
+    "HeaderCenter", parent=header_style, alignment=1
+)
+
 action_data = [
-    ["#", "Action Item", "Framework Link", "Owner", "Timeline", "Impact"],
-    ["1", "Roll out Supplier Code of Conduct to top 80% spend & initiate audit tracking", "EcoVadis (Proc.)\nESRS S2", "Procurement", "Q1–Q2", "High"],
-    ["2", "Transition remaining grid power to 100% certified renewable tariff (GoOs)", "GHG Scope 2\nESRS E1", "Facilities", "Q1–Q2", "High"],
-    ["3", "Collect primary Cat. 1 emission factors from top 10 steel & aluminum suppliers", "GHG Scope 3\nEcoVadis (Env.)", "Procurement &\nSustainability", "Q2–Q4", "High"],
-    ["4", "Compile DNSH evidence for Industrial Recycling & Scrap Recovery (NACE E38.3)", "EU Taxonomy\nESRS E5", "Operations &\nEHS", "Q2–Q3", "Medium"],
-    ["5", "Standardize TRIR, OHS training hours, and anti-bribery e-learning KPIs", "ESRS S1 / G1\nEcoVadis (Ethics)", "HR & Legal", "Q1–Q3", "Medium"],
+    [
+        Paragraph("#", header_center),
+        Paragraph("Action Item", header_style),
+        Paragraph("Framework Link", header_style),
+        Paragraph("Owner", header_style),
+        Paragraph("Timeline", header_center),
+        Paragraph("Impact", header_center),
+    ],
+    [
+        Paragraph("1", cell_center),
+        Paragraph("Roll out Supplier Code of Conduct to top 80% spend &amp; initiate audit tracking", cell_style),
+        Paragraph("EcoVadis (Proc.)<br/>ESRS S2", cell_style),
+        Paragraph("Procurement", cell_style),
+        Paragraph("Q1–Q2", cell_center),
+        Paragraph("High", cell_center),
+    ],
+    [
+        Paragraph("2", cell_center),
+        Paragraph("Transition remaining grid power to 100% certified renewable tariff (GoOs)", cell_style),
+        Paragraph("GHG Scope 2<br/>ESRS E1", cell_style),
+        Paragraph("Facilities", cell_style),
+        Paragraph("Q1–Q2", cell_center),
+        Paragraph("High", cell_center),
+    ],
+    [
+        Paragraph("3", cell_center),
+        Paragraph("Collect primary Cat. 1 emission factors from top 10 steel &amp; aluminum suppliers", cell_style),
+        Paragraph("GHG Scope 3<br/>EcoVadis (Env.)", cell_style),
+        Paragraph("Procurement &amp;<br/>Sustainability", cell_style),
+        Paragraph("Q2–Q4", cell_center),
+        Paragraph("High", cell_center),
+    ],
+    [
+        Paragraph("4", cell_center),
+        Paragraph("Compile DNSH evidence for Industrial Recycling &amp; Scrap Recovery (NACE E38.3)", cell_style),
+        Paragraph("EU Taxonomy<br/>ESRS E5", cell_style),
+        Paragraph("Operations &amp;<br/>EHS", cell_style),
+        Paragraph("Q2–Q3", cell_center),
+        Paragraph("Medium", cell_center),
+    ],
+    [
+        Paragraph("5", cell_center),
+        Paragraph("Standardize TRIR, OHS training hours, and anti-bribery e-learning KPIs", cell_style),
+        Paragraph("ESRS S1 / G1<br/>EcoVadis (Ethics)", cell_style),
+        Paragraph("HR &amp; Legal", cell_style),
+        Paragraph("Q1–Q3", cell_center),
+        Paragraph("Medium", cell_center),
+    ],
 ]
 
-action_tbl = Table(action_data, colWidths=[8*mm, 68*mm, 29*mm, 26*mm, 22*mm, 22*mm])
+action_tbl = Table(action_data, colWidths=[8*mm, 72*mm, 30*mm, 28*mm, 19*mm, 19*mm], repeatRows=1)
 action_tbl.setStyle(TableStyle([
     ("BACKGROUND", (0, 0), (-1, 0), dark),
-    ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
-    ("FONTNAME", (0, 0), (-1, 0), "Helvetica-Bold"),
-    ("FONTSIZE", (0, 0), (-1, -1), 8.2),
-    ("ALIGN", (0, 0), (0, -1), "CENTER"),
-    ("ALIGN", (4, 0), (5, -1), "CENTER"),
     ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
     ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, light_bg]),
     ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#cbd5e1")),
+    ("LEFTPADDING", (0, 0), (-1, -1), 5),
+    ("RIGHTPADDING", (0, 0), (-1, -1), 5),
     ("TOPPADDING", (0, 0), (-1, -1), 6),
     ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
 ]))
 elements.append(action_tbl)
-elements.append(Spacer(1, 10))
-
-elements.append(Paragraph("3. EU Taxonomy & EcoVadis Visual Summary", h2_style))
-if os.path.exists("outputs/charts/taxonomy_ecovadis_summary.png"):
-    elements.append(Image("outputs/charts/taxonomy_ecovadis_summary.png", width=174*mm, height=76*mm))
-
-elements.append(Spacer(1, 10))
-elements.append(Paragraph("4. Data Quality & Next Governance Steps", h2_style))
-elements.append(Paragraph(
-    "• Maintain dual Scope 2 reporting (location-based and market-based) in accordance with the GHG Protocol Scope 2 Guidance.<br/>"
-    "• Replace industry-average emission factors in Scope 3 Cat. 1 with primary supplier-specific data (PCR / EPD) on an annual cycle.<br/>"
-    "• Pair quantitative disclosures with auditable source documentation (utility bills, ERP spend exports, EHS incident logs) using the accompanying <i>ESRS Data Collection Template</i>.",
-    body_style
-))
-
-doc.build(elements)
-print(f"Generated {out_path}")
